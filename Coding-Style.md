@@ -1,8 +1,8 @@
 ## Brief
 We are following `Google C++` style guide, for more details see: https://google.github.io/styleguide/cppguide.html. We are using `cpplint - static code checker for C++` https://github.com/cpplint/cpplint in order to check if the pushed code is following the google C++ style guide or not.
 
-## How to install?
-`$ pip install cpplint`
+## How to use?
+`$ python3 tools/cpplint.py `
 
 ## Why we are using linters?
 Linters play a crucial role in C++ development by helping developers write clean, consistent, and error-free code. Here are some key reasons why linters are important in C++:
