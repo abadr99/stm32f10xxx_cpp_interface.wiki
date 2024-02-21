@@ -1,4 +1,4 @@
-# Coding style
+## Brief
 
 We are following `Google C++` style guide, for more details see: https://google.github.io/styleguide/cppguide.html
 
