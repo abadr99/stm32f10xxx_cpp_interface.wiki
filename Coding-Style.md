@@ -1,7 +1,7 @@
 ## Brief
 We are following `Google C++` style guide, for more details see: https://google.github.io/styleguide/cppguide.html. We are using `cpplint - static code checker for C++` https://github.com/cpplint/cpplint in order to check if the pushed code is following the google C++ style guide or not.
 
-## How to install
+## How to install?
 `$ pip install cpplint`
 
 ## Why we are using linters?
